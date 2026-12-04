@@ -1,6 +1,6 @@
 # 👋 Hello, World!
 
-Hi! I'm **Beka** — a Frontend Development student at [10x](https://10x.edu.ge/kursebi/front-end-development).
+Hi! I'm **Beka** — a Front-End Development student at [10x](https://10x.edu.ge/kursebi/front-end-development).
 
 🚀 I've built some web projects in the past, and now I'm taking my **Front-End Development** skills to the next level!
 
